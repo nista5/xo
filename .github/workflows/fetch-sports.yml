@@ -1,9 +1,6 @@
 name: Fetch & Transform Sports Data
 
 on:
-  schedule:
-    # every 5 minutes (GitHub min is 5)
-    - cron: "*/5 * * * *"
   workflow_dispatch: {}   # manual run
   push:
     branches: [main]
