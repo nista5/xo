@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 05:30:29 AM",
-  "total_matches": 80,
+  "last_update_time": "13/12/2026 05:45:23 AM",
+  "total_matches": 77,
   "live_match": 3,
   "upcoming_match": 73,
-  "ended_match": 4,
+  "ended_match": 1,
   "matches": [
     {
       "status": "LIVE",
@@ -1411,57 +1411,6 @@
       },
       "streams": [],
       "id": "evt_22480",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Real Betis vs Real Racing Club",
-      "eventInfo": {
-        "teamA": "Real Betis",
-        "teamB": "Real Racing Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "13/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22454",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "PEC Zwolle vs Excelsior",
-      "eventInfo": {
-        "teamA": "PEC Zwolle",
-        "teamB": "Excelsior",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2971/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "13/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22479",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "UD Las Palmas vs Celta Fortuna",
-      "eventInfo": {
-        "teamA": "UD Las Palmas",
-        "teamB": "Celta Fortuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24336/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "13/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22485",
       "isHot": false
     }
   ]
