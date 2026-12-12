@@ -40,7 +40,7 @@ jobs:
 
       - name: Run transformer
         env:
-          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://raw.githubusercontent.com/nista5/new-sports/refs/heads/main/tonight-events.json' }}
+          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://new-sports.pages.dev/tonight-events.json' }}
           OUTPUT_FILE: tonight-events.json
         run: python scripts/transform.py
 
