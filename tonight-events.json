@@ -1,36 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 05:00:36 AM",
+  "last_update_time": "13/12/2026 05:15:26 AM",
   "total_matches": 80,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 73,
-  "ended_match": 3,
+  "ended_match": 4,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Gil Vicente vs Sporting CP",
-      "eventInfo": {
-        "teamA": "Gil Vicente",
-        "teamB": "Sporting CP",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "13/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "D SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        }
-      ],
-      "id": "evt_22480",
-      "isHot": false
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -1418,6 +1394,23 @@
       },
       "streams": [],
       "id": "evt_5",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Gil Vicente vs Sporting CP",
+      "eventInfo": {
+        "teamA": "Gil Vicente",
+        "teamB": "Sporting CP",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "13/12/2026 02:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22480",
       "isHot": false
     },
     {
