@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 03:00:35 AM",
-  "total_matches": 87,
+  "last_update_time": "13/12/2026 03:15:28 AM",
+  "total_matches": 86,
   "live_match": 10,
   "upcoming_match": 76,
-  "ended_match": 1,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -1663,23 +1663,6 @@
       },
       "streams": [],
       "id": "evt_5",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Palmeiras vs Mamelodi Sundowns",
-      "eventInfo": {
-        "teamA": "Palmeiras",
-        "teamB": "Mamelodi Sundowns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1963/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
-        "eventName": "FIFA Intercontinental Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
-        "startTime": "12/12/2026 11:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_22488",
       "isHot": false
     }
   ]
