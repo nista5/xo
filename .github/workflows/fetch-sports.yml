@@ -52,6 +52,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "[info] no changes"
           else
-            git commit -m "chore: update tonight-events.json [skip ci]"
+            git commit -m "update tonight-events.json [skip ci]"
             git push
           fi
