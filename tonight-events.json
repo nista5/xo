@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 03:30:43 PM",
-  "total_matches": 68,
+  "last_update_time": "13/12/2026 03:45:35 PM",
+  "total_matches": 75,
   "live_match": 2,
-  "upcoming_match": 66,
+  "upcoming_match": 73,
   "ended_match": 0,
   "matches": [
     {
@@ -675,6 +675,23 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "NFL Redzone",
+      "eventInfo": {
+        "teamA": "NFL Redzone",
+        "teamB": "NFL Redzone",
+        "teamAFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "teamBFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "eventName": "NFL Redzone",
+        "event_logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "startTime": "13/12/2026 11:55:31 PM"
+      },
+      "streams": [],
+      "id": "evt_4195",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Philadelphia Eagles vs Indianapolis Colts",
       "eventInfo": {
         "teamA": "Philadelphia Eagles",
@@ -946,6 +963,40 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Brooklyn Nets vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Brooklyn Nets",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22548",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Oklahoma City Thunder vs Toronto Raptors",
+      "eventInfo": {
+        "teamA": "Oklahoma City Thunder",
+        "teamB": "Toronto Raptors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 02:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22549",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Las Vegas Raiders vs Los Angeles Chargers",
       "eventInfo": {
@@ -997,6 +1048,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Indiana Pacers vs Detroit Pistons",
+      "eventInfo": {
+        "teamA": "Indiana Pacers",
+        "teamB": "Detroit Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 04:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22550",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 05:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22551",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "San Antonio Spurs vs Los Angeles Clippers",
+      "eventInfo": {
+        "teamA": "San Antonio Spurs",
+        "teamB": "Los Angeles Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22552",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Green Bay Packers vs Buffalo Bills",
       "eventInfo": {
@@ -1010,6 +1112,23 @@
       },
       "streams": [],
       "id": "evt_22509",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings vs New Orleans Pelicans",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "New Orleans Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22553",
       "isHot": false
     },
     {
