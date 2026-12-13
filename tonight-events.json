@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 07:15:25 PM",
+  "last_update_time": "13/12/2026 07:30:29 PM",
   "total_matches": 75,
-  "live_match": 11,
-  "upcoming_match": 64,
+  "live_match": 13,
+  "upcoming_match": 62,
   "ended_match": 0,
   "matches": [
     {
@@ -54,12 +54,20 @@
           "channel_name": "HOTSTAR HIN (IND)",
           "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
           "user_agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)",
-          "referer": "https://www.hotstar.com/"
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
         },
         {
           "channel_name": "HOTSTAR ENG (IND)",
           "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?",
-          "user_agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)",
+          "user_agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+        },
+        {
+          "channel_name": "JIO HOTSTAR (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "referer": "https://www.hotstar.com/"
         },
         {
@@ -488,7 +496,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Willem II Tilburg vs ADO Den Haag",
       "eventInfo": {
@@ -500,12 +508,18 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
         "startTime": "13/12/2026 07:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveXo HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
       "id": "evt_22539",
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "FC Groningen vs Feyenoord",
       "eventInfo": {
@@ -517,7 +531,13 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
         "startTime": "13/12/2026 07:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveXo HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
       "id": "evt_22536",
       "isHot": false
     },
