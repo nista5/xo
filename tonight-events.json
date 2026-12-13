@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 08:30:34 PM",
+  "last_update_time": "13/12/2026 08:45:25 PM",
   "total_matches": 73,
-  "live_match": 17,
-  "upcoming_match": 56,
+  "live_match": 18,
+  "upcoming_match": 55,
   "ended_match": 0,
   "matches": [
     {
@@ -671,7 +671,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "ILT International League T20",
       "eventInfo": {
