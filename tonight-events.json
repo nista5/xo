@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 05:30:29 AM",
-  "total_matches": 36,
+  "last_update_time": "14/12/2026 05:45:25 AM",
+  "total_matches": 33,
   "live_match": 5,
   "upcoming_match": 27,
-  "ended_match": 4,
+  "ended_match": 1,
   "matches": [
     {
       "status": "LIVE",
@@ -673,57 +673,6 @@
       },
       "streams": [],
       "id": "evt_22549",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Brooklyn Nets vs Boston Celtics",
-      "eventInfo": {
-        "teamA": "Brooklyn Nets",
-        "teamB": "Boston Celtics",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22548",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Real Madrid vs Osasuna",
-      "eventInfo": {
-        "teamA": "Real Madrid",
-        "teamB": "Osasuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "14/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22527",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Real Valladolid vs CD Tenerife",
-      "eventInfo": {
-        "teamA": "Real Valladolid",
-        "teamB": "CD Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "14/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22544",
       "isHot": false
     }
   ]
