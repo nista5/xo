@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 12:30:30 PM",
-  "total_matches": 69,
+  "last_update_time": "13/12/2026 12:45:27 PM",
+  "total_matches": 68,
   "live_match": 2,
   "upcoming_match": 65,
-  "ended_match": 2,
+  "ended_match": 1,
   "matches": [
     {
       "status": "LIVE",
@@ -1242,23 +1242,6 @@
       },
       "streams": [],
       "id": "evt_6",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Portland Trail Blazers vs Atlanta Hawks",
-      "eventInfo": {
-        "teamA": "Portland Trail Blazers",
-        "teamB": "Atlanta Hawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 09:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22496",
       "isHot": false
     }
   ]
