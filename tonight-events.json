@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 02:15:22 AM",
+  "last_update_time": "14/12/2026 02:30:29 AM",
   "total_matches": 50,
-  "live_match": 18,
-  "upcoming_match": 32,
+  "live_match": 19,
+  "upcoming_match": 31,
   "ended_match": 0,
   "matches": [
     {
@@ -706,7 +706,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Oklahoma City Thunder vs Toronto Raptors",
       "eventInfo": {
