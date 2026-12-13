@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 10:30:31 AM",
-  "total_matches": 73,
-  "live_match": 5,
+  "last_update_time": "13/12/2026 10:45:24 AM",
+  "total_matches": 72,
+  "live_match": 4,
   "upcoming_match": 66,
   "ended_match": 2,
   "matches": [
@@ -87,41 +87,6 @@
         }
       ],
       "id": "evt_6",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Phoenix Suns vs Minnesota Timberwolves",
-      "eventInfo": {
-        "teamA": "Phoenix Suns",
-        "teamB": "Minnesota Timberwolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveXo HD",
-          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/561827eb-6d43-40a5-86ca-f3c95a17afc9master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/Y444AAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_22494",
       "isHot": false
     },
     {
@@ -1384,6 +1349,23 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Phoenix Suns vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "13/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22494",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Miami Heat vs New York Knicks",
       "eventInfo": {
         "teamA": "Miami Heat",
@@ -1396,23 +1378,6 @@
       },
       "streams": [],
       "id": "evt_22493",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Cleveland Cavaliers vs Golden State Warriors",
-      "eventInfo": {
-        "teamA": "Cleveland Cavaliers",
-        "teamB": "Golden State Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22492",
       "isHot": false
     }
   ]
