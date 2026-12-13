@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 01:30:27 AM",
+  "last_update_time": "14/12/2026 01:45:34 AM",
   "total_matches": 56,
-  "live_match": 17,
-  "upcoming_match": 39,
+  "live_match": 19,
+  "upcoming_match": 37,
   "ended_match": 0,
   "matches": [
     {
@@ -634,7 +634,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Olympique Lyonnais vs Olympique de Marseille",
       "eventInfo": {
@@ -651,7 +651,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "SSC Napoli vs AC Milan",
       "eventInfo": {
