@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 05:15:26 AM",
-  "total_matches": 38,
+  "last_update_time": "14/12/2026 05:30:29 AM",
+  "total_matches": 36,
   "live_match": 5,
   "upcoming_match": 27,
-  "ended_match": 6,
+  "ended_match": 4,
   "matches": [
     {
       "status": "LIVE",
@@ -724,40 +724,6 @@
       },
       "streams": [],
       "id": "evt_22544",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Olympique Lyonnais vs Olympique de Marseille",
-      "eventInfo": {
-        "teamA": "Olympique Lyonnais",
-        "teamB": "Olympique de Marseille",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-        "eventName": "Ligue 1",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "startTime": "14/12/2026 01:45:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22530",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "SSC Napoli vs AC Milan",
-      "eventInfo": {
-        "teamA": "SSC Napoli",
-        "teamB": "AC Milan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "14/12/2026 01:45:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22523",
       "isHot": false
     }
   ]
