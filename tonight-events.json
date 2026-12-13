@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "13/12/2026 07:30:33 AM",
-  "total_matches": 76,
+  "last_update_time": "13/12/2026 07:45:27 AM",
+  "total_matches": 75,
   "live_match": 6,
   "upcoming_match": 69,
-  "ended_match": 1,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -1446,23 +1446,6 @@
       },
       "streams": [],
       "id": "evt_5",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Memphis Grizzlies vs Milwaukee Bucks",
-      "eventInfo": {
-        "teamA": "Memphis Grizzlies",
-        "teamB": "Milwaukee Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 04:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22489",
       "isHot": false
     }
   ]
