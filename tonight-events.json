@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 12:15:25 AM",
-  "total_matches": 55,
+  "last_update_time": "14/12/2026 12:30:33 AM",
+  "total_matches": 54,
   "live_match": 21,
-  "upcoming_match": 34,
+  "upcoming_match": 33,
   "ended_match": 0,
   "matches": [
     {
@@ -105,42 +105,6 @@
         }
       ],
       "id": "evt_22547",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Fenerbahçe vs Trabzonspor",
-      "eventInfo": {
-        "teamA": "Fenerbahçe",
-        "teamB": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "13/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/JVVVAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_22545",
       "isHot": false
     },
     {
@@ -505,9 +469,9 @@
       "streams": [
         {
           "channel_name": "RedZone - Week 14",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmdl7z4cz4/out/v1/e8f00c1766b34ae8ba4aa4154807ad1b/cenc.mpd",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "928614397b0356a8f379b3f4cafb9dc2:1cf2e24f0f8dfbd4ce7e97be19c088f3"
+          "drm_key": "05e0b82c50a7f189adc88878bd0df59f:4b4d454f8eb8b93092a91d600a65961e"
         },
         {
           "channel_name": "REDZONE FHD",
@@ -564,6 +528,12 @@
       },
       "streams": [
         {
+          "channel_name": "NFL GAMEPASS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnco1m7h3u/out/v1/3216e1031303482e80d943875d83e46d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "99b508809eb455349780d418515e0c2c:48b4a10abd7137815f108597d6b39514"
+        },
+        {
           "channel_name": "LiveXo HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62529/load-playlist?",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -593,6 +563,12 @@
         "startTime": "14/12/2026 12:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "NFL GAMEPASS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xg7yxljp9g/out/v1/862a94703f554493a62f62b1fef7fe47/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "7ad8a35ea08517a8a89f9b604fa03c2f:cc37649bfc0be232aca299ab63f39858"
+        },
         {
           "channel_name": "LiveXo HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62535/load-playlist?",
@@ -624,6 +600,12 @@
       },
       "streams": [
         {
+          "channel_name": "NFL GAMEPASS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeu1maqhqq/out/v1/ece8595f289442db8853278e5dca37b3/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "1a429b2f69872102ccd2ac67b9fa8330:38d31476ec7bea97ac6819a704a77ac1"
+        },
+        {
           "channel_name": "LiveXo HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62539/load-playlist?",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -652,7 +634,26 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "startTime": "14/12/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "NFL GAMEPASS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o7vnlbribv/out/v1/cb3a85fc3e0244f9b87f2f392d141322/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "e73a91a3d28b474b8cc399c1b8abb051:31878b564db1ff42be902cdbc37f7b82"
+        },
+        {
+          "channel_name": "LiveXo HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62537/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveXo NFL",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62538/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
       "id": "evt_22499",
       "isHot": false
     },
@@ -742,7 +743,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "SV Werder Bremen vs Bayer 04 Leverkusen",
       "eventInfo": {
