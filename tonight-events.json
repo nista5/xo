@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 06:00:35 AM",
-  "total_matches": 33,
+  "last_update_time": "14/12/2026 06:15:25 AM",
+  "total_matches": 32,
   "live_match": 5,
   "upcoming_match": 27,
-  "ended_match": 1,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -656,23 +656,6 @@
       },
       "streams": [],
       "id": "evt_6",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Oklahoma City Thunder vs Toronto Raptors",
-      "eventInfo": {
-        "teamA": "Oklahoma City Thunder",
-        "teamB": "Toronto Raptors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 02:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22549",
       "isHot": false
     }
   ]
