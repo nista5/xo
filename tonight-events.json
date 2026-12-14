@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 10:45:23 AM",
-  "total_matches": 37,
+  "last_update_time": "14/12/2026 11:00:33 AM",
+  "total_matches": 34,
   "live_match": 0,
   "upcoming_match": 34,
-  "ended_match": 3,
+  "ended_match": 0,
   "matches": [
     {
       "status": "UPCOMING",
@@ -583,57 +583,6 @@
       },
       "streams": [],
       "id": "evt_6",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Cruz Azul vs CD Guadalajara",
-      "eventInfo": {
-        "teamA": "Cruz Azul",
-        "teamB": "CD Guadalajara",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1947/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1938/image",
-        "eventName": "Liga MX, Apertura",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "startTime": "14/12/2026 08:00:07 AM"
-      },
-      "streams": [],
-      "id": "evt_22425",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings vs New Orleans Pelicans",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "New Orleans Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22553",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Green Bay Packers vs Buffalo Bills",
-      "eventInfo": {
-        "teamA": "Green Bay Packers",
-        "teamB": "Buffalo Bills",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "14/12/2026 07:20:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22509",
       "isHot": false
     }
   ]
