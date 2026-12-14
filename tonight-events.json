@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 09:30:31 AM",
-  "total_matches": 27,
+  "last_update_time": "14/12/2026 09:45:26 AM",
+  "total_matches": 37,
   "live_match": 3,
-  "upcoming_match": 24,
+  "upcoming_match": 34,
   "ended_match": 0,
   "matches": [
     {
@@ -26,12 +26,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
         },
         {
           "channel_name": "TSN SPORTS 3 FHD",
@@ -74,6 +68,12 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62617/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/62617?ad=111"
         }
       ],
       "id": "evt_22553",
@@ -366,6 +366,159 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Hazem vs Al-Qadsiah",
+      "eventInfo": {
+        "teamA": "Al-Hazem",
+        "teamB": "Al-Qadsiah",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "15/12/2026 08:50:00 PM"
+      },
+      "streams": [],
+      "id": "evt_22561",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ahli vs Al-Ettifaq",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Al-Ettifaq",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "15/12/2026 11:30:00 PM"
+      },
+      "streams": [],
+      "id": "evt_22562",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "CE Europa vs Málaga CF",
+      "eventInfo": {
+        "teamA": "CE Europa",
+        "teamB": "Málaga CF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22565",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Zamora CF vs Real Betis",
+      "eventInfo": {
+        "teamA": "Zamora CF",
+        "teamB": "Real Betis",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22566",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Manchester City vs Bradford City",
+      "eventInfo": {
+        "teamA": "Manchester City",
+        "teamB": "Bradford City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22563",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bologna vs Palermo",
+      "eventInfo": {
+        "teamA": "Bologna",
+        "teamB": "Palermo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+        "eventName": "Coppa Italia",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22564",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Real Zaragoza vs FC Barcelona",
+      "eventInfo": {
+        "teamA": "Real Zaragoza",
+        "teamB": "FC Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22569",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Antequera vs Villarreal",
+      "eventInfo": {
+        "teamA": "Antequera",
+        "teamB": "Villarreal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22567",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Cartagena vs Sevilla",
+      "eventInfo": {
+        "teamA": "FC Cartagena",
+        "teamB": "Sevilla",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22568",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "WWE NXT",
       "eventInfo": {
@@ -430,6 +583,23 @@
       },
       "streams": [],
       "id": "evt_22366",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "eventInfo": {
+        "teamA": "Paris Saint-Germain",
+        "teamB": "Mamelodi Sundowns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
+        "eventName": "FIFA Intercontinental Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+        "startTime": "16/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_22570",
       "isHot": false
     },
     {
