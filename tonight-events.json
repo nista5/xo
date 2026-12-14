@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "14/12/2026 08:30:29 AM",
-  "total_matches": 28,
+  "last_update_time": "14/12/2026 08:45:25 AM",
+  "total_matches": 27,
   "live_match": 3,
   "upcoming_match": 24,
-  "ended_match": 1,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -515,23 +515,6 @@
       },
       "streams": [],
       "id": "evt_6",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Chicago Bulls vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Chicago Bulls",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 05:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22551",
       "isHot": false
     }
   ]
