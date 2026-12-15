@@ -14,7 +14,7 @@ from datetime import datetime, timezone, timedelta
 # ---------- CONFIG ----------
 SOURCE_URL = os.getenv(
     "SOURCE_URL",
-    "https://new-sports.pages.dev/tonight-events.json"
+    "https://new-sports-private.pages.dev/tonight-events.json"
 )
 OUTPUT_FILE = os.getenv("OUTPUT_FILE", "tonight-events.json")
 TELEGRAM_CHANNEL = "https://t.me/LiveZoneTV"
