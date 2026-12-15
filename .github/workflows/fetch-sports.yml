@@ -22,27 +22,60 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      # 1. Checkout Public Repository (xo)
       - name: Checkout Public repo
         uses: actions/checkout@v4
-        with:
-          persist-credentials: false
 
+      # 2. Checkout Private Repository
       - name: Checkout Private repo
         uses: actions/checkout@v4
         with:
-          repository: nista5/xo-private
-          token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
+          repository: nista5/new-sports-private
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: private-source
           persist-credentials: true
 
-      - name: Git config
-        run: |
-          git -C private-source config user.name "github-actions[bot]"
-          git -C private-source config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      # 3. Setup Python
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-      - name: Commit & Push Private JSON
+      # 4. Install dependency
+      - name: Install dependencies
         run: |
-          cd private-source
+          python -m pip install --upgrade pip
+          pip install requests
+
+      # 5. Check private script
+      - name: Check private script
+        run: |
+          test -f private-source/scripts/transform.py
+          echo "Private transformer found."
+
+      # 6. Run private transformer
+      - name: Fetch & Transform JSON
+        working-directory: private-source
+        env:
+          OUTPUT_FILE: tonight-events.json
+        run: |
+          python scripts/transform.py
+
+          echo "Checking generated JSON..."
+          test -s tonight-events.json
+
+          python -m json.tool tonight-events.json > /dev/null
+
+          echo "JSON generated successfully."
+
+      # 7. Commit & Push to Private Repository
+      - name: Commit & Push Private JSON
+        working-directory: private-source
+        run: |
+          set -e
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add tonight-events.json
 
@@ -52,5 +85,9 @@ jobs:
           fi
 
           git commit -m "update tonight-events.json"
+
           git pull --rebase origin main
+
           git push origin HEAD:main
+
+          echo "Private JSON updated successfully."
