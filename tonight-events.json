@@ -1,53 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "15/12/2026 09:15:23 AM",
+  "last_update_time": "15/12/2026 09:30:30 AM",
   "total_matches": 39,
-  "live_match": 10,
+  "live_match": 9,
   "upcoming_match": 25,
-  "ended_match": 4,
+  "ended_match": 5,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "WWE Raw",
-      "eventInfo": {
-        "teamA": "Raw",
-        "teamB": "Raw",
-        "teamAFlag": "https://iili.io/C3vwB0Q.png",
-        "teamBFlag": "https://iili.io/C3vwB0Q.png",
-        "eventName": "Monday Night Raw",
-        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-        "startTime": "15/12/2026 06:00:46 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveXo HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62654/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveXo LIVE",
-          "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://26hrwgorfcmh.windows-devs.top/"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/nnnn.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_14",
-      "isHot": false
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -764,6 +723,23 @@
       },
       "streams": [],
       "id": "evt_6",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "WWE Raw",
+      "eventInfo": {
+        "teamA": "Raw",
+        "teamB": "Raw",
+        "teamAFlag": "https://iili.io/C3vwB0Q.png",
+        "teamBFlag": "https://iili.io/C3vwB0Q.png",
+        "eventName": "Monday Night Raw",
+        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+        "startTime": "15/12/2026 06:00:46 AM"
+      },
+      "streams": [],
+      "id": "evt_14",
       "isHot": false
     },
     {
