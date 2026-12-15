@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "15/12/2026 11:00:44 AM",
-  "total_matches": 32,
+  "last_update_time": "15/12/2026 11:15:25 AM",
+  "total_matches": 31,
   "live_match": 4,
   "upcoming_match": 24,
-  "ended_match": 4,
+  "ended_match": 3,
   "matches": [
     {
       "status": "LIVE",
@@ -605,23 +605,6 @@
       },
       "streams": [],
       "id": "evt_22571",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Houston Rockets vs New York Knicks",
-      "eventInfo": {
-        "teamA": "Houston Rockets",
-        "teamB": "New York Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "15/12/2026 07:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22579",
       "isHot": false
     }
   ]
