@@ -30,7 +30,7 @@ jobs:
       - name: Checkout Private repo
         uses: actions/checkout@v4
         with:
-          repository: nista5/new-sports-private
+          repository: nista5/xo-private
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: private-source
           persist-credentials: true
