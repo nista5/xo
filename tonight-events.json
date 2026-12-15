@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "15/12/2026 07:30:30 AM",
+  "last_update_time": "15/12/2026 07:45:22 AM",
   "total_matches": 39,
   "live_match": 10,
   "upcoming_match": 29,
@@ -137,7 +137,7 @@
       "streams": [
         {
           "channel_name": "LiveXo HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/58315/load-playlist?",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62654/load-playlist?",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "referer": "https://gooz.aapmains.net"
         },
@@ -147,12 +147,6 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "ALT SERVER",
-          "stream_url": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://streamscenter.online/"
-        },
-        {
           "channel_name": "LiveXo LIVE",
           "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -160,7 +154,7 @@
         },
         {
           "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/TGGGAA.m3u8",
+          "stream_url": "http://193.47.62.59/hls/nnnn.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
