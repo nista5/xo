@@ -1,15 +1,16 @@
+
 name: Fetch & Transform Sports Data
 
 on:
-  workflow_dispatch: {}   # manual run
+  workflow_dispatch:
+
   push:
     branches: [main]
     paths:
-      - "scripts/**"
       - ".github/workflows/fetch-sports.yml"
 
 permissions:
-  contents: write   # needed to push tonight-events.json
+  contents: read
 
 concurrency:
   group: fetch-sports
@@ -21,34 +22,35 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Checkout repo
+      - name: Checkout Public repo
         uses: actions/checkout@v4
         with:
+          persist-credentials: false
+
+      - name: Checkout Private repo
+        uses: actions/checkout@v4
+        with:
+          repository: nista5/xo-private
+          token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
+          path: private-source
           persist-credentials: true
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-          cache: pip
-
-      - name: Install deps
-        run: pip install -r requirements.txt
-
-      - name: Run transformer
-        env:
-          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://new-sports-private.pages.dev/tonight-events.json' }}
-          OUTPUT_FILE: tonight-events.json
-        run: python scripts/transform.py
-
-      - name: Commit & push if changed
+      - name: Git config
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C private-source config user.name "github-actions[bot]"
+          git -C private-source config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Commit & Push Private JSON
+        run: |
+          cd private-source
+
           git add tonight-events.json
+
           if git diff --cached --quiet; then
-            echo "[info] no changes"
-          else
-            git commit -m "update tonight-events.json"
-            git push
+            echo "[info] No changes"
+            exit 0
           fi
+
+          git commit -m "update tonight-events.json"
+          git pull --rebase origin main
+          git push origin HEAD:main
