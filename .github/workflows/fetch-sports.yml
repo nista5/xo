@@ -37,7 +37,7 @@ jobs:
 
       - name: Run transformer
         env:
-          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://new-sports.pages.dev/tonight-events.json' }}
+          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://new-sports-private.pages.dev/tonight-events.json' }}
           OUTPUT_FILE: tonight-events.json
         run: python scripts/transform.py
 
